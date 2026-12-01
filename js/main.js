@@ -54,9 +54,25 @@
     });
   }
 
+  function safeGetLang() {
+    try {
+      return localStorage.getItem('lang') || DEFAULT_LANG;
+    } catch {
+      return DEFAULT_LANG;
+    }
+  }
+
+  function safeSetLang(lang) {
+    try {
+      localStorage.setItem('lang', lang);
+    } catch {
+      // Ignore storage errors when third-party storage is blocked
+    }
+  }
+
   async function setLanguage(lang) {
     const safeLang = SUPPORTED_LANGS.includes(lang) ? lang : DEFAULT_LANG;
-    localStorage.setItem('lang', safeLang);
+    safeSetLang(safeLang);
     const dict = await loadTranslations(safeLang);
     applyTranslations(dict, safeLang);
   }
@@ -112,7 +128,7 @@
       btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
     });
 
-    const savedLang = localStorage.getItem('lang') || DEFAULT_LANG;
+    const savedLang = safeGetLang();
     setLanguage(savedLang);
   });
 })();

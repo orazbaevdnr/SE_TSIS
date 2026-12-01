@@ -5,8 +5,8 @@ Personal portfolio and academic website built for **AI-driven Software Engineeri
 ## Overview
 - **Languages:** Kazakh (`kk`), Russian (`ru`), English (`en`)
 - **Hosting:** InfinityFree (HTTPS)
-- **Vibe-coding platform:** `<Platform Name, e.g., Bolt.new>`
-- **Live URL:** `https://<StudentID>.freedev.app`
+- **Vibe-coding platform:** Antigravity (Gemini 4 Hydrogen)
+- **Live URL:** `http://dnrtsis.site.je`
 
 ## Project Structure
 ```text

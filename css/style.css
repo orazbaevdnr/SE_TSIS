@@ -326,7 +326,7 @@ main {
 .form-group textarea {
   width: 100%;
   padding: 0.6rem 0.75rem;
-  border: 1px solid var(--border);
+  border: 1px solid #64748b;
   border-radius: 4px;
   font-family: inherit;
   font-size: 1rem;
