@@ -1,0 +1,9 @@
+Public URL: http://dnrtsis.site.je (HTTPS: https://dnrtsis.site.je)
+Final Commit ID: <git rev-parse --short HEAD>
+Release Tag: v1.0
+Deployment Date: 2026-12-04
+
+Known Limitations:
+1. Client-side i18n requires JavaScript enabled (falls back to English HTML if JS is disabled).
+2. Contact form performs client-side validation and directs users to email/LinkedIn (no backend mail server on static InfinityFree hosting).
+3. InfinityFree free hosting may occasionally show brief downtime or control panel ads.

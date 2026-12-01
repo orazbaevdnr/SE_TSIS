@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "home": {
+      "title": "Daniyar Orazbaev — Junior Developer & KBTU Student",
+      "description": "Personal website of Daniyar Orazbaev, 2nd-year Information Systems student at KBTU."
+    },
+    "education": {
+      "title": "Education & Experience — Daniyar Orazbaev",
+      "description": "Academic background at KBTU (SITE) and work experience."
+    },
+    "subjects": {
+      "title": "Completed Subjects — Daniyar Orazbaev",
+      "description": "Core computer science and software engineering subjects studied at KBTU."
+    },
+    "projects": {
+      "title": "Projects & Hobbies — Daniyar Orazbaev",
+      "description": "Software projects, Telegram bots, web apps, and extracurricular interests."
+    },
+    "plans": {
+      "title": "Future Plans — Daniyar Orazbaev",
+      "description": "Academic and career goals in software engineering and AI."
+    },
+    "contact": {
+      "title": "Contact & Privacy — Daniyar Orazbaev",
+      "description": "Contact information, feedback form, and privacy statement."
+    }
+  },
+  "nav": {
+    "brand": "Daniyar Orazbaev",
+    "menu": "Menu",
+    "home": "Home",
+    "education": "Education",
+    "subjects": "Subjects",
+    "projects": "Projects",
+    "plans": "Plans",
+    "contact": "Contact"
+  },
+  "footer": {
+    "copyright": "© 2026 Daniyar Orazbaev · Almaty, Kazakhstan",
+    "privacy": "Personal data (phone, address, grades) is not published."
+  },
+  "home": {
+    "title": "Daniyar Orazbaev",
+    "subtitle": "Junior Developer (React · TypeScript · Python) · 2nd-year Information Systems student at KBTU",
+    "summary": "Second-year Information Systems student at Kazakh-British Technical University (SITE). I write code in Python, JavaScript and TypeScript and have built Telegram bots, websites and a React marketplace web app. Former waiter and bartender, so I am comfortable communicating with customers and working in a team.",
+    "btnProjects": "View Projects",
+    "btnContact": "Contact Me",
+    "skillsTitle": "Core Skills",
+    "skillLangTitle": "Languages & Frontend",
+    "skillLangDesc": "Python, JavaScript, TypeScript, SQL, C++ (basic), HTML, CSS, React 18, Vite, Tailwind CSS, React Router.",
+    "skillServTitle": "Services & Tools",
+    "skillServDesc": "Firebase Auth, REST API, Telegram bots, Git, GitHub, Railway.",
+    "skillBaseTitle": "Fundamentals & Languages",
+    "skillBaseDesc": "Algorithms & Data Structures, AI interest. Languages: Kazakh (fluent), Russian (fluent), English (A2–B1)."
+  },
+  "education": {
+    "title": "Education & Experience",
+    "eduTitle": "Academic Background",
+    "kbtuTitle": "Kazakh-British Technical University (KBTU)",
+    "kbtuMeta": "Almaty, Kazakhstan · 2025 – 2029",
+    "kbtuDesc": "Bachelor's degree in Information Systems, School of Information Technology and Engineering (SITE).",
+    "schoolTitle": "Secondary Education",
+    "schoolDesc": "Completed secondary school in Kazakhstan with a focus on mathematics and informatics.",
+    "workTitle": "Work Experience",
+    "waiterTitle": "Waiter / Bartender",
+    "waiterMeta": "Customer Service & Teamwork",
+    "waiterDesc": "Served customers and handled their requests, dealt with objections and incoming inquiries, worked in a team and kept to service standards."
+  },
+  "subjects": {
+    "title": "Completed Subjects",
+    "intro": "Courses studied during my Information Systems program at KBTU.",
+    "s1Title": "CSCI3115 · Computer Systems Architecture",
+    "s1Desc": "Hardware architecture, processor organization, memory hierarchy, and low-level system principles.",
+    "s2Title": "CSCI2208 · Software Development Tools",
+    "s2Desc": "Modern development environments, version control, build tools, and collaborative workflows.",
+    "s3Title": "INFT3107 · Fundamentals of Information Systems",
+    "s3Desc": "Core concepts of information systems, data processing, and enterprise architecture.",
+    "s4Title": "INFT3105 · Business Fundamentals for IS",
+    "s4Desc": "Business processes, IT project value, and aligning information systems with organizational goals.",
+    "s5Title": "LAN1119P · Russian Language (Advanced)",
+    "s5Desc": "Academic and professional communication, technical writing, and argumentation.",
+    "s6Title": "PHE108d · Physical Education",
+    "s6Desc": "Regular physical training, strength, and endurance.",
+    "s7Title": "CSCI1103 · Programming Principles I",
+    "s7Desc": "Foundations of programming, control flow, functions, and basic data structures.",
+    "s8Title": "CSCI1204 · Programming Principles II",
+    "s8Desc": "Object-oriented programming, abstraction, and modular software design.",
+    "s9Title": "CSCI1102 · Discrete Structures",
+    "s9Desc": "Logic, sets, relations, combinatorics, and graph theory for computer science.",
+    "s10Title": "INFT1101 · Information & Communication Technologies",
+    "s10Desc": "Digital literacy, computer systems, networks, and productivity tools.",
+    "s11Title": "MAT1245 · Calculus I",
+    "s11Desc": "Limits, derivatives, integrals, and mathematical analysis.",
+    "s12Title": "MATH1203 · Linear Algebra for Engineers",
+    "s12Desc": "Matrices, vector spaces, linear transformations, and eigenvalues.",
+    "s13Title": "LAN1196 · Foreign Language (English A2)",
+    "s13Desc": "English grammar, vocabulary, reading, and speaking practice.",
+    "s14Title": "HUM1101 · History of Kazakhstan",
+    "s14Desc": "Key historical periods, culture, and statehood of Kazakhstan.",
+    "s15Title": "HUM1102 · Philosophy",
+    "s15Desc": "Critical thinking, ethics, epistemology, and philosophical traditions.",
+    "s16Title": "HUM1141 · Socio-Political Knowledge",
+    "s16Desc": "Political science, sociology, cultural studies, and psychology."
+  },
+  "projects": {
+    "title": "Projects & Hobbies",
+    "p1Title": "Student Marketplace",
+    "p1Meta": "University Project · React 18, TypeScript, Vite, Tailwind CSS, Firebase Auth",
+    "p1Desc": "Campus marketplace for textbooks, electronics, furniture, and clothes. Features debounced search (300 ms), filters, client-side image compression (1024 px), optimistic favorites, Firebase Auth (email, Google, Microsoft), and an ApiClient interface swapping mock/REST adapters.",
+    "p1Link": "View on GitHub",
+    "p2Title": "Telegram Bots (Python)",
+    "p2Meta": "Personal Projects · Python, Railway",
+    "p2Desc": "Built Telegram bots with custom logic and user request handling, deployed on Railway.",
+    "p3Title": "Social Policy",
+    "p3Meta": "Web Project · GitHub Pages",
+    "p3Desc": "Static web project published on GitHub Pages.",
+    "p3Link": "Open Live Site",
+    "hobbiesTitle": "Hobbies & Interests",
+    "hobbiesDesc": "Regular workouts and fitness, artificial intelligence, building practical web tools, learning modern frontend architecture, and team communication."
+  },
+  "plans": {
+    "title": "Future Plans",
+    "shortTitle": "Short-Term Goals (2026–2027)",
+    "shortDesc": "Secure a Junior Developer / Software Engineering internship, deepen React + TypeScript + Python skills, and improve English to B2.",
+    "longTitle": "Long-Term Goals (2027–2029)",
+    "longDesc": "Graduate from KBTU (SITE) with a strong portfolio, build scalable full-stack and AI-powered products, and grow into a Middle Software Engineer."
+  },
+  "contact": {
+    "title": "Contact & Privacy",
+    "directTitle": "Direct Links",
+    "emailLabel": "Email:",
+    "formTitle": "Send a Message",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "emailInputLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "msgLabel": "Message",
+    "msgPlaceholder": "Your message...",
+    "submitBtn": "Validate & Send",
+    "privacyTitle": "Privacy Statement",
+    "privacyText": "This website is created solely for academic and professional presentation. Personal data (phone number, home address, grades) is neither published nor collected.",
+    "validation": {
+      "empty": "Please fill in all fields.",
+      "email": "Please enter a valid email address.",
+      "success": "Form validated! Please reach out via email or LinkedIn for a direct reply."
+    }
+  }
+}

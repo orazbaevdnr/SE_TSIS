@@ -1,0 +1,7 @@
+flowchart TD
+    Browser["User Browser (Mobile / Desktop)"] --> HTML["Static HTML Pages\n(index.html, pages/*.html)"]
+    HTML --> CSS["css/style.css\n(Mobile-first, Semantic)"]
+    HTML --> JS["js/main.js\n(i18n Engine, Nav, Form Validation)"]
+    JS --> I18N["i18n/*.json\n(kk.json, ru.json, en.json)"]
+    JS --> LS["localStorage\n(Selected Language)"]
+    HTML --> Assets["assets/\n(SVG Icons, Media)"]

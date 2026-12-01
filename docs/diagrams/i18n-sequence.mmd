@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor User
+    participant UI as HTML Page
+    participant JS as i18n Engine (main.js)
+    participant LS as localStorage
+    participant JSON as i18n/{lang}.json
+
+    User->>UI: Clicks language button (KK / RU / EN)
+    UI->>JS: Trigger setLanguage(lang)
+    JS->>LS: Save lang preference
+    JS->>JSON: Fetch translation file
+    JSON-->>JS: Return JSON dictionary
+    JS->>UI: Update [data-i18n] text, placeholders, <title>, <html lang>
+    UI-->>User: Page updates in-place without leaving current URL

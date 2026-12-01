@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniyar Orazbaev — Junior Developer & KBTU Student</title>
+  <meta name="description" content="Personal website of Daniyar Orazbaev, 2nd-year Information Systems student at KBTU.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" data-i18n="nav.brand">Daniyar Orazbaev</a>
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">KK</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" data-i18n="nav.menu">Menu</button>
+      </div>
+      <nav id="main-nav" class="main-nav" aria-label="Main Navigation">
+        <a href="index.html" aria-current="page" data-i18n="nav.home">Home</a>
+        <a href="pages/education.html" data-i18n="nav.education">Education</a>
+        <a href="pages/subjects.html" data-i18n="nav.subjects">Subjects</a>
+        <a href="pages/projects.html" data-i18n="nav.projects">Projects</a>
+        <a href="pages/plans.html" data-i18n="nav.plans">Plans</a>
+        <a href="pages/contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-inner">
+        <img src="assets/avatar.jpg" alt="Daniyar Orazbaev" class="avatar">
+        <div>
+          <h1 data-i18n="home.title">Daniyar Orazbaev</h1>
+          <p class="subtitle" data-i18n="home.subtitle">Junior Developer (React · TypeScript · Python) · 2nd-year Information Systems student at KBTU</p>
+          <p data-i18n="home.summary">Second-year Information Systems student at Kazakh-British Technical University (SITE). I write code in Python, JavaScript and TypeScript and have built Telegram bots, websites and a React marketplace web app. Former waiter and bartender, so I am comfortable communicating with customers and working in a team.</p>
+          <div class="actions">
+            <a href="pages/projects.html" class="btn btn-primary" data-i18n="home.btnProjects">View Projects</a>
+            <a href="pages/contact.html" class="btn btn-secondary" data-i18n="home.btnContact">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="home.skillsTitle">Core Skills</h2>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3 data-i18n="home.skillLangTitle">Languages &amp; Frontend</h3>
+          <p data-i18n="home.skillLangDesc">Python, JavaScript, TypeScript, SQL, C++ (basic), HTML, CSS, React 18, Vite, Tailwind CSS, React Router.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="home.skillServTitle">Services &amp; Tools</h3>
+          <p data-i18n="home.skillServDesc">Firebase Auth, REST API, Telegram bots, Git, GitHub, Railway.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="home.skillBaseTitle">Fundamentals &amp; Languages</h3>
+          <p data-i18n="home.skillBaseDesc">Algorithms &amp; Data Structures, AI interest. Languages: Kazakh (fluent), Russian (fluent), English (A2–B1).</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div data-i18n="footer.copyright">© 2026 Daniyar Orazbaev · Almaty, Kazakhstan</div>
+        <div data-i18n="footer.privacy">Personal data (phone, address, grades) is not published.</div>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Daniyar0612" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/orazbaevdaniyar-9a6a083a3" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:daniyar0612@icloud.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
