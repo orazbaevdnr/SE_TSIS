@@ -3,9 +3,9 @@
 ## 1. Таблица трассировки (AC → Тест → Результат)
 | AC | Требование | Тест | Результат | Доказательство |
 |---|---|---|---|---|
-| AC-01 | FR-01 | T-01 | Pending | `evidence/home_en.png` |
-| AC-02 | FR-02 | T-02, T-03, T-04 | Pending | `evidence/lang_switch.png` |
-| AC-03 | FR-03, FR-04 | T-01 | Pending | `evidence/education.png` |
+| AC-01 | FR-01 | T-01 | Pass (Browser) | `http://dnrtsis.site.je` |
+| AC-02 | FR-02 | T-02, T-03, T-04 | Pass (Browser) | `KK/RU/EN` verified |
+| AC-03 | FR-03, FR-04 | T-01 | Pass (Browser) | `/pages/education.html`, `/pages/subjects.html` |
 | AC-04 | FR-06 | T-08 | Pending | `evidence/projects.png` |
 | AC-05 | FR-08 | T-09 | Pending | `evidence/contact_form.png` |
 | AC-06 | NFR-01 | T-05, T-06, T-07 | Pending | `evidence/mobile_375.png` |
